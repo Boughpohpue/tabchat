@@ -1,2 +1,4 @@
 # tabchat
-Tabchat is an advanced communication solution based on the BroadcastChannel technology, enabling real-time synchronization and communication between multiple browser tabs.
+Tabchat is a robust library built on BroadcastChannel that enables communication and state synchronization across multiple browser tabs. With its flexible architecture, users can create rooms, in which participants can join and interact. Each room can have its own list of participants, and communication between tabs is seamlessly managed through a ping-pong mechanism, ensuring real-time synchronization of states. Tabchat supports various communication scenarios, from sending messages to handling dynamic state synchronization. Additionally, the project is designed to be easily extendable with new features, such as participant roles, message history, or different synchronization strategies.
+
+This solution is ideal for applications requiring communication between multiple browser tabs, such as collaborative editors, real-time distributed applications, or monitoring systems that span multiple devices.
