@@ -1,4 +1,4 @@
-import { Gimme } from '../compiled/just.js-1.0.1.js';
+import { Gimme } from 'https://boughpohpue.github.io/just.js/compiled/just.js-1.0.1.js';
 import { TabchatMessage, TabchatRoom, TabchatHub } from '../compiled/tabchat-1.0.1.js';
 
 

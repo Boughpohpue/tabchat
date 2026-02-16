@@ -1,4 +1,4 @@
-import { nameof, Is, Gimme, Otis } from './.external/just.js-1.0.1.js';
+import { nameof, Is, Gimme, Otis } from 'https://boughpohpue.github.io/just.js/compiled/just.js-1.0.1.js';
 import { TabchatMessage } from './tabchat_message.js';
 import { TabchatRoom } from './tabchat_room.js';
 

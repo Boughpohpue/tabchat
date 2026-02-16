@@ -1,4 +1,4 @@
-import { Gimme } from './.external/just.js-1.0.1.js';
+import { Gimme } from 'https://boughpohpue.github.io/just.js/compiled/just.js-1.0.1.js';
 
 export class TabchatMessage {
   subject;

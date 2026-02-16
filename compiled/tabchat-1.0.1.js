@@ -1,7 +1,7 @@
 /* ================================================================================== */
 /* >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>     TABCHAT.JS     <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< */
 /* ================================================================================== */
-import { nameof, Is, Gimme, Otis } from './just.js-1.0.1.js';
+import { nameof, Is, Gimme, Otis } from 'https://boughpohpue.github.io/just.js/compiled/just.js-1.0.1.js';
 
 /* >>>---> tabchat_message.js >-----------------------------------------------------> */
 export class TabchatMessage {

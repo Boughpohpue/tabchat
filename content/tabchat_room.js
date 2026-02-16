@@ -1,4 +1,4 @@
-import { Is, Otis } from './.external/just.js-1.0.1.js';
+import { Is, Otis } from 'https://boughpohpue.github.io/just.js/compiled/just.js-1.0.1.js';
 import { TabchatMessage } from './tabchat_message.js';
 
 export class TabchatRoom {
